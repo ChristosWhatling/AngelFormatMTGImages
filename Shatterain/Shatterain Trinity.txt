@@ -6,7 +6,7 @@
 			"type": "Legendary Creature — Human Artificer ",
 			"collector_number": "7",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/The Last.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/The Last.png"
 			}
 		},
 		{
@@ -16,7 +16,7 @@
 			"type": "World Enchantment",
 			"collector_number": "1",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Altered Perception.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Altered Perception.png"
 			}
 		},
 		{
@@ -26,7 +26,7 @@
 			"type": "Enchantment — Aura ",
 			"collector_number": "91",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Conversion to the Cause.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Conversion to the Cause.png"
 			}
 		},
 		{
@@ -36,7 +36,7 @@
 			"type": "Enchantment — Saga ",
 			"collector_number": "215",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Prophecy of Creation.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Prophecy of Creation.png"
 			}
 		},
 		{
@@ -46,7 +46,7 @@
 			"type": "Enchantment — Aura ",
 			"collector_number": "103",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Mark of the Herald.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Mark of the Herald.png"
 			}
 		},
 		{
@@ -56,7 +56,7 @@
 			"type": "Instant",
 			"collector_number": "150",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Unwinnable Situation.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Unwinnable Situation.png"
 			}
 		},
 		{
@@ -66,7 +66,7 @@
 			"type": "Sorcery",
 			"collector_number": "73",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Rebuild from Nothing.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Rebuild from Nothing.png"
 			}
 		},
 		{
@@ -76,7 +76,7 @@
 			"type": "Creature — Human Cleric ",
 			"collector_number": "105",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Mordom Cultist.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Mordom Cultist.png"
 			}
 		},
 		{
@@ -86,7 +86,7 @@
 			"type": "Legendary Kindred Artifact — Construct ",
 			"collector_number": "250",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/She's Lost to Time.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/She's Lost to Time.png"
 			}
 		},
 		{
@@ -96,7 +96,7 @@
 			"type": "Artifact Creature — Construct Wall ",
 			"collector_number": "240",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Long Since Forgotten, Scrap.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Long Since Forgotten, Scrap.png"
 			}
 		},
 		{
@@ -106,7 +106,7 @@
 			"type": "Artifact — Equipment ",
 			"collector_number": "113",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Sacrifical Knife.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Sacrifical Knife.png"
 			}
 		},
 		{
@@ -116,7 +116,7 @@
 			"type": "Legendary Land",
 			"collector_number": "255",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Baltaria, City of Legend.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Baltaria, City of Legend.png"
 			}
 		},
 		{
@@ -126,7 +126,7 @@
 			"type": "Legendary Artifact — Equipment ",
 			"collector_number": "129",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Eonbrand.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Eonbrand.png"
 			}
 		},
 		{
@@ -136,7 +136,7 @@
 			"type": "Creature — Dinosaur Ox ",
 			"collector_number": "191",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Tenatious Hornodon.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Tenatious Hornodon.png"
 			}
 		},
 		{
@@ -146,7 +146,7 @@
 			"type": "Sorcery",
 			"collector_number": "75",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Rule the Land.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Rule the Land.png"
 			}
 		},
 		{
@@ -156,7 +156,7 @@
 			"type": "Enchantment",
 			"collector_number": "127",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Domination.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Domination.png"
 			}
 		},
 		{
@@ -166,7 +166,7 @@
 			"type": "Creature — Human Warrior ",
 			"collector_number": "120",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Army Henchman.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Army Henchman.png"
 			}
 		},
 		{
@@ -176,7 +176,7 @@
 			"type": "Legendary Creature — Human Cleric ",
 			"collector_number": "118",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Zarev, Leader of the Mordom.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Zarev, Leader of the Mordom.png"
 			}
 		},
 		{
@@ -186,7 +186,7 @@
 			"type": "Instant",
 			"collector_number": "136",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Hellflame.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Hellflame.png"
 			}
 		},
 		{
@@ -196,7 +196,7 @@
 			"type": "Enchantment — Saga ",
 			"collector_number": "2",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/The Beginnings of Man's Extinction.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/The Beginnings of Man's Extinction.png"
 			}
 		},
 		{
@@ -206,7 +206,7 @@
 			"type": "Artifact Creature — Construct ",
 			"collector_number": "243",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/On Its Last Legs.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/On Its Last Legs.png"
 			}
 		},
 		{
@@ -216,7 +216,7 @@
 			"type": "Creature — Human Wizard ",
 			"collector_number": "53",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Battle-Ready Mage.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Battle-Ready Mage.png"
 			}
 		},
 		{
@@ -226,7 +226,7 @@
 			"type": "Creature — Horse ",
 			"collector_number": "133",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Firebolt Steed.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Firebolt Steed.png"
 			}
 		},
 		{
@@ -236,7 +236,7 @@
 			"type": "Sorcery",
 			"collector_number": "51",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/All Out Attack.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/All Out Attack.png"
 			}
 		},
 		{
@@ -246,7 +246,7 @@
 			"type": "Enchantment — Saga ",
 			"collector_number": "214",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Prophecy of Ascension.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Prophecy of Ascension.png"
 			}
 		},
 		{
@@ -256,7 +256,7 @@
 			"type": "Enchantment",
 			"collector_number": "100",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Inequivalent Exchange.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Inequivalent Exchange.png"
 			}
 		},
 		{
@@ -266,7 +266,7 @@
 			"type": "Creature — Human Wizard ",
 			"collector_number": "55",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Careful Apprentice.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Careful Apprentice.png"
 			}
 		},
 		{
@@ -276,7 +276,7 @@
 			"type": "Legendary Enchantment Creature — Elemental Human Wizard ",
 			"collector_number": "79",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Stjorn, Divine Mentor.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Stjorn, Divine Mentor.png"
 			}
 		},
 		{
@@ -286,7 +286,7 @@
 			"type": "Sorcery",
 			"collector_number": "183",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Rebuild, Home.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Rebuild, Home.png"
 			}
 		},
 		{
@@ -296,7 +296,7 @@
 			"type": "Creature — Snake Basilisk Leech ",
 			"collector_number": "177",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Parasitic Basilisk.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Parasitic Basilisk.png"
 			}
 		},
 		{
@@ -306,7 +306,7 @@
 			"type": "Enchantment — Saga ",
 			"collector_number": "216",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Prophecy of Protection.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Prophecy of Protection.png"
 			}
 		},
 		{
@@ -316,7 +316,7 @@
 			"type": "Sorcery",
 			"collector_number": "110",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Repent.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Repent.png"
 			}
 		},
 		{
@@ -326,7 +326,7 @@
 			"type": "Instant",
 			"collector_number": "134",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Foreseen Betrayal.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Foreseen Betrayal.png"
 			}
 		},
 		{
@@ -336,7 +336,7 @@
 			"type": "Artifact",
 			"collector_number": "219",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Alchemist's Epitaph.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Alchemist's Epitaph.png"
 			}
 		},
 		{
@@ -346,7 +346,7 @@
 			"type": "Legendary Land",
 			"collector_number": "254",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/The Academy Of Divine Arts.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/The Academy Of Divine Arts.png"
 			}
 		},
 		{
@@ -356,7 +356,7 @@
 			"type": "Creature — Jellyfish Pest ",
 			"collector_number": "161",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Clinger Pest.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Clinger Pest.png"
 			}
 		},
 		{
@@ -366,7 +366,7 @@
 			"type": "Creature — Elf Archer ",
 			"collector_number": "132",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Firebolt Archer.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Firebolt Archer.png"
 			}
 		},
 		{
@@ -376,7 +376,7 @@
 			"type": "Instant",
 			"collector_number": "83",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Unrivaled Machinations.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Unrivaled Machinations.png"
 			}
 		},
 		{
@@ -386,7 +386,7 @@
 			"type": "Legendary Enchantment Planeswalker — Aura Psyche ",
 			"collector_number": "108",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Psyche, False God.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Psyche, False God.png"
 			}
 		},
 		{
@@ -396,7 +396,7 @@
 			"type": "Creature — Human Wizard Scholar ",
 			"collector_number": "76",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Seasoned Scholar.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Seasoned Scholar.png"
 			}
 		},
 		{
@@ -406,7 +406,7 @@
 			"type": "Instant",
 			"collector_number": "8",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Last Attempt at Something Great.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Last Attempt at Something Great.png"
 			}
 		},
 		{
@@ -416,7 +416,7 @@
 			"type": "Artifact Enchantment Creature — Construct ",
 			"collector_number": "244",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/One With the System.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/One With the System.png"
 			}
 		},
 		{
@@ -426,7 +426,7 @@
 			"type": "Creature — Bear Deer ",
 			"collector_number": "156",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Buckbear.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Buckbear.png"
 			}
 		},
 		{
@@ -436,7 +436,7 @@
 			"type": "Creature — Crab Ape ",
 			"collector_number": "204",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Scuttleswinger.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Scuttleswinger.png"
 			}
 		},
 		{
@@ -446,7 +446,7 @@
 			"type": "Creature — Human Assassin ",
 			"collector_number": "137",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Hired Assassin.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Hired Assassin.png"
 			}
 		},
 		{
@@ -456,7 +456,7 @@
 			"type": "Instant",
 			"collector_number": "155",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Bite Down.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Bite Down.png"
 			}
 		},
 		{
@@ -466,7 +466,7 @@
 			"type": "Legendary World Artifact",
 			"collector_number": "246",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/The Remains of The First.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/The Remains of The First.png"
 			}
 		},
 		{
@@ -476,7 +476,7 @@
 			"type": "Artifact Creature — Construct ",
 			"collector_number": "233",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/It Has Become Its Own Fuel.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/It Has Become Its Own Fuel.png"
 			}
 		},
 		{
@@ -486,7 +486,7 @@
 			"type": "Sorcery",
 			"collector_number": "82",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Uneasy Summoning.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Uneasy Summoning.png"
 			}
 		},
 		{
@@ -496,7 +496,7 @@
 			"type": "World Enchantment",
 			"collector_number": "179",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Powered by the Earth.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Powered by the Earth.png"
 			}
 		},
 		{
@@ -506,7 +506,7 @@
 			"type": "Artifact",
 			"collector_number": "228",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Earth Auger.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Earth Auger.png"
 			}
 		},
 		{
@@ -516,7 +516,7 @@
 			"type": "Legendary World Enchantment — Saga ",
 			"collector_number": "205",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/The Shatter.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/The Shatter.png"
 			}
 		},
 		{
@@ -526,7 +526,7 @@
 			"type": "Creature — Fungus Lizard ",
 			"collector_number": "190",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Symbiotic Mycotilia.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Symbiotic Mycotilia.png"
 			}
 		},
 		{
@@ -536,7 +536,7 @@
 			"type": "Instant",
 			"collector_number": "126",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Dawn Bolt.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Dawn Bolt.png"
 			}
 		},
 		{
@@ -546,7 +546,7 @@
 			"type": "Creature — Human Cleric ",
 			"collector_number": "111",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Revitalized Devotee.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Revitalized Devotee.png"
 			}
 		},
 		{
@@ -556,7 +556,7 @@
 			"type": "Legendary Artifact Creature — Elemental Soldier ",
 			"collector_number": "197",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Drifter, Right Hand Armor.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Drifter, Right Hand Armor.png"
 			}
 		},
 		{
@@ -566,7 +566,7 @@
 			"type": "Creature — Construct Druid ",
 			"collector_number": "163",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Contrasting Caretaker.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Contrasting Caretaker.png"
 			}
 		},
 		{
@@ -576,7 +576,7 @@
 			"type": "Instant",
 			"collector_number": "195",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Chapel Rediscovery.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Chapel Rediscovery.png"
 			}
 		},
 		{
@@ -586,7 +586,7 @@
 			"type": "Land",
 			"collector_number": "258",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Eternal Ruin.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Eternal Ruin.png"
 			}
 		},
 		{
@@ -596,7 +596,7 @@
 			"type": "Creature — Elk Cat ",
 			"collector_number": "189",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Skittish Destroyer.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Skittish Destroyer.png"
 			}
 		},
 		{
@@ -606,7 +606,7 @@
 			"type": "Instant",
 			"collector_number": "102",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Live Again.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Live Again.png"
 			}
 		},
 		{
@@ -616,7 +616,7 @@
 			"type": "Enchantment — Aura ",
 			"collector_number": "165",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Enhanced Afterimage.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Enhanced Afterimage.png"
 			}
 		},
 		{
@@ -626,7 +626,7 @@
 			"type": "Creature — Fox Jackal ",
 			"collector_number": "187",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Shortsighted Hunter.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Shortsighted Hunter.png"
 			}
 		},
 		{
@@ -636,7 +636,7 @@
 			"type": "Artifact — Equipment ",
 			"collector_number": "242",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/No Longer Optimal.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/No Longer Optimal.png"
 			}
 		},
 		{
@@ -646,7 +646,7 @@
 			"type": "Creature — Human Wizard ",
 			"collector_number": "59",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Divine Invoker.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Divine Invoker.png"
 			}
 		},
 		{
@@ -656,7 +656,7 @@
 			"type": "Legendary Enchantment Creature — Fungus Elemental ",
 			"collector_number": "176",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Navicca, Essence of the Wild.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Navicca, Essence of the Wild.png"
 			}
 		},
 		{
@@ -666,7 +666,7 @@
 			"type": "Artifact Creature — Thopter ",
 			"collector_number": "251",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/A Temporary Transport.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/A Temporary Transport.png"
 			}
 		},
 		{
@@ -676,7 +676,7 @@
 			"type": "World Enchantment",
 			"collector_number": "12",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Our Assembly Line.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Our Assembly Line.png"
 			}
 		},
 		{
@@ -686,7 +686,7 @@
 			"type": "Instant",
 			"collector_number": "64",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Flawless Prediction.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Flawless Prediction.png"
 			}
 		},
 		{
@@ -696,7 +696,7 @@
 			"type": "Instant",
 			"collector_number": "194",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Cauterizing Slash.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Cauterizing Slash.png"
 			}
 		},
 		{
@@ -706,7 +706,7 @@
 			"type": "Creature — Human Warrior ",
 			"collector_number": "145",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Short-Blade Apprentice.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Short-Blade Apprentice.png"
 			}
 		},
 		{
@@ -716,7 +716,7 @@
 			"type": "Enchantment — Aura ",
 			"collector_number": "138",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Imbue With Vim.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Imbue With Vim.png"
 			}
 		},
 		{
@@ -726,7 +726,7 @@
 			"type": "Land",
 			"collector_number": "256",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Devestated Barrens.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Devestated Barrens.png"
 			}
 		},
 		{
@@ -736,7 +736,7 @@
 			"type": "Land",
 			"collector_number": "260",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Home.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Home.png"
 			}
 		},
 		{
@@ -746,7 +746,7 @@
 			"type": "Land",
 			"collector_number": "257",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Divine Training Camp.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Divine Training Camp.png"
 			}
 		},
 		{
@@ -756,7 +756,7 @@
 			"type": "Legendary Artifact",
 			"collector_number": "227",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Door to Salvation.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Door to Salvation.png"
 			}
 		},
 		{
@@ -766,7 +766,7 @@
 			"type": "Creature — Human Cleric ",
 			"collector_number": "117",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Worshipper of Demise.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Worshipper of Demise.png"
 			}
 		},
 		{
@@ -776,7 +776,7 @@
 			"type": "Instant",
 			"collector_number": "141",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Inflame.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Inflame.png"
 			}
 		},
 		{
@@ -786,7 +786,7 @@
 			"type": "Artifact Creature — Construct ",
 			"collector_number": "235",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Its Continued Assistance.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Its Continued Assistance.png"
 			}
 		},
 		{
@@ -796,7 +796,7 @@
 			"type": "Sorcery",
 			"collector_number": "88",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Birth of the Self.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Birth of the Self.png"
 			}
 		},
 		{
@@ -806,7 +806,7 @@
 			"type": "Instant",
 			"collector_number": "56",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Chaotic Coolth.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Chaotic Coolth.png"
 			}
 		},
 		{
@@ -816,7 +816,7 @@
 			"type": "Artifact Creature — Construct ",
 			"collector_number": "234",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/It Mourns the Fallen.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/It Mourns the Fallen.png"
 			}
 		},
 		{
@@ -826,7 +826,7 @@
 			"type": "Enchantment",
 			"collector_number": "109",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Psychopompathy.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Psychopompathy.png"
 			}
 		},
 		{
@@ -836,7 +836,7 @@
 			"type": "Enchantment — Saga ",
 			"collector_number": "181",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Prophecy of Discovery.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Prophecy of Discovery.png"
 			}
 		},
 		{
@@ -846,7 +846,7 @@
 			"type": "Land Creature — Boar Forest ",
 			"collector_number": "264",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Soil Amalgamate.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Soil Amalgamate.png"
 			}
 		},
 		{
@@ -856,7 +856,7 @@
 			"type": "Creature — Plant Lizard ",
 			"collector_number": "169",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Grasping Barkwalla.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Grasping Barkwalla.png"
 			}
 		},
 		{
@@ -866,7 +866,7 @@
 			"type": "World Enchantment",
 			"collector_number": "62",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Divinity.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Divinity.png"
 			}
 		},
 		{
@@ -876,7 +876,7 @@
 			"type": "Artifact Creature — Elemental Warrior ",
 			"collector_number": "152",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Volcanic Imbued.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Volcanic Imbued.png"
 			}
 		},
 		{
@@ -886,7 +886,7 @@
 			"type": "Creature — Human Wizard Cleric ",
 			"collector_number": "196",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Converted Ascendant.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Converted Ascendant.png"
 			}
 		},
 		{
@@ -896,7 +896,7 @@
 			"type": "Creature — Elephant Horse ",
 			"collector_number": "166",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Equiephant.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Equiephant.png"
 			}
 		},
 		{
@@ -906,7 +906,7 @@
 			"type": "World Enchantment",
 			"collector_number": "94",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Depraved Sanctity.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Depraved Sanctity.png"
 			}
 		},
 		{
@@ -916,7 +916,7 @@
 			"type": "Enchantment Artifact — Shrine ",
 			"collector_number": "106",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Mysterious Shrine.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Mysterious Shrine.png"
 			}
 		},
 		{
@@ -926,7 +926,7 @@
 			"type": "Artifact Creature — Elemental Warrior ",
 			"collector_number": "66",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Imbued Spellcrafter.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Imbued Spellcrafter.png"
 			}
 		},
 		{
@@ -936,7 +936,7 @@
 			"type": "Legendary Creature — Human Warrior ",
 			"collector_number": "148",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Taphik Shadowmend, Ruthless.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Taphik Shadowmend, Ruthless.png"
 			}
 		},
 		{
@@ -946,7 +946,7 @@
 			"type": "World Enchantment",
 			"collector_number": "122",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Blazing Charge.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Blazing Charge.png"
 			}
 		},
 		{
@@ -956,7 +956,7 @@
 			"type": "Creature — Human Cleric ",
 			"collector_number": "95",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Disposable Believer.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Disposable Believer.png"
 			}
 		},
 		{
@@ -966,7 +966,7 @@
 			"type": "Sorcery",
 			"collector_number": "93",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Deep-Rooted Anguish.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Deep-Rooted Anguish.png"
 			}
 		},
 		{
@@ -976,7 +976,7 @@
 			"type": "Creature — Human Knight ",
 			"collector_number": "143",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Reocurring Problem.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Reocurring Problem.png"
 			}
 		},
 		{
@@ -986,7 +986,7 @@
 			"type": "Creature — Zombie Cleric Knight ",
 			"collector_number": "99",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Guided Rider.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Guided Rider.png"
 			}
 		},
 		{
@@ -996,7 +996,7 @@
 			"type": "Sorcery",
 			"collector_number": "11",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Necessary Precaution.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Necessary Precaution.png"
 			}
 		},
 		{
@@ -1006,7 +1006,7 @@
 			"type": "Artifact Creature — Construct ",
 			"collector_number": "232",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Has Seen the First End.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Has Seen the First End.png"
 			}
 		},
 		{
@@ -1016,7 +1016,7 @@
 			"type": "Creature — Human Wizard Noble ",
 			"collector_number": "71",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Noble Academy Attendant.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Noble Academy Attendant.png"
 			}
 		},
 		{
@@ -1026,7 +1026,7 @@
 			"type": "Instant",
 			"collector_number": "58",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Cyclonic Rift.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Cyclonic Rift.png"
 			}
 		},
 		{
@@ -1036,7 +1036,7 @@
 			"type": "Instant",
 			"collector_number": "131",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Fated Duel.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Fated Duel.png"
 			}
 		},
 		{
@@ -1046,7 +1046,7 @@
 			"type": "Artifact Creature — Robot Rogue ",
 			"collector_number": "34",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Goods Peddler.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Goods Peddler.png"
 			}
 		},
 		{
@@ -1056,7 +1056,7 @@
 			"type": "Kindred Artifact — Assembly-Worker ",
 			"collector_number": "221",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Assembly Station.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Assembly Station.png"
 			}
 		},
 		{
@@ -1066,7 +1066,7 @@
 			"type": "Instant",
 			"collector_number": "3",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Discovery, Salvation, Continuation.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Discovery, Salvation, Continuation.png"
 			}
 		},
 		{
@@ -1076,7 +1076,7 @@
 			"type": "Enchantment Creature — Spirit ",
 			"collector_number": "202",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Relic Spirit.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Relic Spirit.png"
 			}
 		},
 		{
@@ -1086,7 +1086,7 @@
 			"type": "Creature — Human Wizard ",
 			"collector_number": "69",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Lurking Ascendant.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Lurking Ascendant.png"
 			}
 		},
 		{
@@ -1096,7 +1096,7 @@
 			"type": "Creature — Shapeshifter ",
 			"collector_number": "4",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Failed Experiment.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Failed Experiment.png"
 			}
 		},
 		{
@@ -1106,7 +1106,7 @@
 			"type": "Legendary Creature — Human Soldier ",
 			"collector_number": "206",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Thinuc, Squadron Mercenary.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Thinuc, Squadron Mercenary.png"
 			}
 		},
 		{
@@ -1116,7 +1116,7 @@
 			"type": "Legendary Artifact Planeswalker",
 			"collector_number": "231",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/The First, Point of Return.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/The First, Point of Return.png"
 			}
 		},
 		{
@@ -1126,7 +1126,7 @@
 			"type": "Artifact Creature — Spider Construct ",
 			"collector_number": "237",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Its Skittering Everpresent.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Its Skittering Everpresent.png"
 			}
 		},
 		{
@@ -1136,7 +1136,7 @@
 			"type": "Instant",
 			"collector_number": "98",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Goodbye to Sanity.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Goodbye to Sanity.png"
 			}
 		},
 		{
@@ -1146,7 +1146,7 @@
 			"type": "Creature — Basilisk Beast ",
 			"collector_number": "182",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Ravenous Basilisk.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Ravenous Basilisk.png"
 			}
 		},
 		{
@@ -1156,7 +1156,7 @@
 			"type": "Enchantment",
 			"collector_number": "178",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Perpetual Migration.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Perpetual Migration.png"
 			}
 		},
 		{
@@ -1166,7 +1166,7 @@
 			"type": "Artifact Creature — Elemental Soldier ",
 			"collector_number": "140",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Imbued Soldier.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Imbued Soldier.png"
 			}
 		},
 		{
@@ -1176,7 +1176,7 @@
 			"type": "Legendary Artifact — Equipment ",
 			"collector_number": "229",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/The Final Blade.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/The Final Blade.png"
 			}
 		},
 		{
@@ -1186,7 +1186,7 @@
 			"type": "Sorcery",
 			"collector_number": "89",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Bring the End.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Bring the End.png"
 			}
 		},
 		{
@@ -1196,7 +1196,7 @@
 			"type": "Artifact — Equipment ",
 			"collector_number": "238",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Last Hope.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Last Hope.png"
 			}
 		},
 		{
@@ -1206,7 +1206,7 @@
 			"type": "World Enchantment",
 			"collector_number": "52",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Attempts at Ascent.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Attempts at Ascent.png"
 			}
 		},
 		{
@@ -1216,7 +1216,7 @@
 			"type": "Creature — Crab Turtle ",
 			"collector_number": "158",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Cancerudines.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Cancerudines.png"
 			}
 		},
 		{
@@ -1226,7 +1226,7 @@
 			"type": "Enchantment — Saga ",
 			"collector_number": "80",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Stjorn's Near Ascent.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Stjorn's Near Ascent.png"
 			}
 		},
 		{
@@ -1236,7 +1236,7 @@
 			"type": "Instant",
 			"collector_number": "70",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Nix.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Nix.png"
 			}
 		},
 		{
@@ -1246,7 +1246,7 @@
 			"type": "Sorcery",
 			"collector_number": "184",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Retake Nature.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Retake Nature.png"
 			}
 		},
 		{
@@ -1256,7 +1256,7 @@
 			"type": "Creature — Human Knight ",
 			"collector_number": "198",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Endblader.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Endblader.png"
 			}
 		},
 		{
@@ -1266,7 +1266,7 @@
 			"type": "World Enchantment",
 			"collector_number": "142",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Neverending War.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Neverending War.png"
 			}
 		},
 		{
@@ -1276,7 +1276,7 @@
 			"type": "Artifact — Equipment ",
 			"collector_number": "248",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Rookie's Wand.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Rookie's Wand.png"
 			}
 		},
 		{
@@ -1286,7 +1286,7 @@
 			"type": "Artifact — Equipment ",
 			"collector_number": "247",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Rookie's Sword.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Rookie's Sword.png"
 			}
 		},
 		{
@@ -1296,7 +1296,7 @@
 			"type": "Creature — Beast Snake ",
 			"collector_number": "186",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Serpentine Onca.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Serpentine Onca.png"
 			}
 		},
 		{
@@ -1306,7 +1306,7 @@
 			"type": "Artifact Creature — Food Clue Blood Treasure ",
 			"collector_number": "225",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Commodity Crusher.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Commodity Crusher.png"
 			}
 		},
 		{
@@ -1316,7 +1316,7 @@
 			"type": "Artifact Creature — Elemental Warrior ",
 			"collector_number": "121",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Bladesworn Imbued.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Bladesworn Imbued.png"
 			}
 		},
 		{
@@ -1326,7 +1326,7 @@
 			"type": "Instant",
 			"collector_number": "97",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Final Edict.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Final Edict.png"
 			}
 		},
 		{
@@ -1336,7 +1336,7 @@
 			"type": "Artifact Creature — Bird Construct ",
 			"collector_number": "226",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Curious Watcher.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Curious Watcher.png"
 			}
 		},
 		{
@@ -1346,7 +1346,7 @@
 			"type": "Creature — Zombie Fish Elf ",
 			"collector_number": "203",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Rotting Remains.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Rotting Remains.png"
 			}
 		},
 		{
@@ -1356,7 +1356,7 @@
 			"type": "Artifact — Equipment ",
 			"collector_number": "245",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Purpose Yet to be Found.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Purpose Yet to be Found.png"
 			}
 		},
 		{
@@ -1366,7 +1366,7 @@
 			"type": "Artifact Creature — Dinosaur ",
 			"collector_number": "223",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/The Bellowed.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/The Bellowed.png"
 			}
 		},
 		{
@@ -1376,7 +1376,7 @@
 			"type": "World Enchantment",
 			"collector_number": "6",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Inspirational Spark.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Inspirational Spark.png"
 			}
 		},
 		{
@@ -1386,7 +1386,7 @@
 			"type": "Creature — Human Scout ",
 			"collector_number": "153",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Wandering Lookout.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Wandering Lookout.png"
 			}
 		},
 		{
@@ -1396,7 +1396,7 @@
 			"type": "Instant",
 			"collector_number": "135",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Fury Charm.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Fury Charm.png"
 			}
 		},
 		{
@@ -1406,7 +1406,7 @@
 			"type": "Enchantment — Saga ",
 			"collector_number": "180",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Prophecy of Collapse.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Prophecy of Collapse.png"
 			}
 		},
 		{
@@ -1416,7 +1416,7 @@
 			"type": "Enchantment — Saga ",
 			"collector_number": "213",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Prophecy of Annihilation.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Prophecy of Annihilation.png"
 			}
 		},
 		{
@@ -1426,7 +1426,7 @@
 			"type": "Artifact Creature — Elemental Knight ",
 			"collector_number": "209",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Divine Imbued.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Divine Imbued.png"
 			}
 		},
 		{
@@ -1436,7 +1436,7 @@
 			"type": "Sorcery",
 			"collector_number": "217",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Step Out the Gate.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Step Out the Gate.png"
 			}
 		},
 		{
@@ -1446,7 +1446,7 @@
 			"type": "Artifact Creature — Robot ",
 			"collector_number": "207",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Truth Conveyer.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Truth Conveyer.png"
 			}
 		},
 		{
@@ -1456,7 +1456,7 @@
 			"type": "Creature — Human Citizen ",
 			"collector_number": "78",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Spellcrafting Natural.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Spellcrafting Natural.png"
 			}
 		},
 		{
@@ -1466,7 +1466,7 @@
 			"type": "Legendary Artifact Creature — Golem ",
 			"collector_number": "193",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Bahn, Crumbled Golem.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Bahn, Crumbled Golem.png"
 			}
 		},
 		{
@@ -1476,7 +1476,7 @@
 			"type": "Creature — Beast Warrior ",
 			"collector_number": "201",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Pangolin Combatant.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Pangolin Combatant.png"
 			}
 		},
 		{
@@ -1486,7 +1486,7 @@
 			"type": "Instant",
 			"collector_number": "86",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Ashen Plague.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Ashen Plague.png"
 			}
 		},
 		{
@@ -1496,7 +1496,7 @@
 			"type": "Artifact Creature — Construct ",
 			"collector_number": "85",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Animated Idol.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Animated Idol.png"
 			}
 		},
 		{
@@ -1506,7 +1506,7 @@
 			"type": "Artifact",
 			"collector_number": "218",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Abandoned Home.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Abandoned Home.png"
 			}
 		},
 		{
@@ -1516,7 +1516,7 @@
 			"type": "Artifact Creature — Construct ",
 			"collector_number": "249",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/The Search.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/The Search.png"
 			}
 		},
 		{
@@ -1526,7 +1526,7 @@
 			"type": "Instant",
 			"collector_number": "63",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Exclude.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Exclude.png"
 			}
 		},
 		{
@@ -1536,7 +1536,7 @@
 			"type": "Enchantment — Aura ",
 			"collector_number": "10",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Machine Domination.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Machine Domination.png"
 			}
 		},
 		{
@@ -1546,7 +1546,7 @@
 			"type": "Instant",
 			"collector_number": "162",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Consume the Artificial.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Consume the Artificial.png"
 			}
 		},
 		{
@@ -1556,7 +1556,7 @@
 			"type": "Creature — Lizard Construct ",
 			"collector_number": "160",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Chroguana.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Chroguana.png"
 			}
 		},
 		{
@@ -1566,7 +1566,7 @@
 			"type": "Artifact Creature — Elemental ",
 			"collector_number": "67",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Imbued Transporter.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Imbued Transporter.png"
 			}
 		},
 		{
@@ -1576,7 +1576,7 @@
 			"type": "Artifact Creature — Construct ",
 			"collector_number": "236",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Its Last Moments in Relaxation.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Its Last Moments in Relaxation.png"
 			}
 		},
 		{
@@ -1586,7 +1586,7 @@
 			"type": "Enchantment — Aura ",
 			"collector_number": "54",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Bubble Snare.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Bubble Snare.png"
 			}
 		},
 		{
@@ -1596,7 +1596,7 @@
 			"type": "Enchantment — Saga ",
 			"collector_number": "112",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Rise of the Mordom Cult.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Rise of the Mordom Cult.png"
 			}
 		},
 		{
@@ -1606,7 +1606,7 @@
 			"type": "Legendary Creature — Zombie ",
 			"collector_number": "115",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Volgrag, Faithful Dead.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Volgrag, Faithful Dead.png"
 			}
 		},
 		{
@@ -1616,7 +1616,7 @@
 			"type": "Sorcery",
 			"collector_number": "107",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Prophetic Tutor.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Prophetic Tutor.png"
 			}
 		},
 		{
@@ -1626,7 +1626,7 @@
 			"type": "Instant",
 			"collector_number": "167",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Excess Nutrition.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Excess Nutrition.png"
 			}
 		},
 		{
@@ -1636,7 +1636,7 @@
 			"type": "Creature — Bird Cat ",
 			"collector_number": "159",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Chirpchop.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Chirpchop.png"
 			}
 		},
 		{
@@ -1646,7 +1646,7 @@
 			"type": "Instant",
 			"collector_number": "168",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Experimental Incubation.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Experimental Incubation.png"
 			}
 		},
 		{
@@ -1656,7 +1656,7 @@
 			"type": "Sorcery",
 			"collector_number": "128",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Enraged Charge.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Enraged Charge.png"
 			}
 		},
 		{
@@ -1666,7 +1666,7 @@
 			"type": "Artifact",
 			"collector_number": "61",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Divine Spellbook.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Divine Spellbook.png"
 			}
 		},
 		{
@@ -1676,7 +1676,7 @@
 			"type": "Artifact",
 			"collector_number": "157",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Buried Skull.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Buried Skull.png"
 			}
 		},
 		{
@@ -1686,7 +1686,7 @@
 			"type": "Artifact Creature — Elemental Wizard ",
 			"collector_number": "124",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Conjuring Imbued.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Conjuring Imbued.png"
 			}
 		},
 		{
@@ -1696,7 +1696,7 @@
 			"type": "World Enchantment",
 			"collector_number": "175",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/The Merging.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/The Merging.png"
 			}
 		},
 		{
@@ -1706,7 +1706,7 @@
 			"type": "Enchantment — Saga ",
 			"collector_number": "119",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Acquiring the Final Blade.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Acquiring the Final Blade.png"
 			}
 		},
 		{
@@ -1716,7 +1716,7 @@
 			"type": "Legendary Artifact Creature — Construct ",
 			"collector_number": "230",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/The First, As it Once Was.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/The First, As it Once Was.png"
 			}
 		},
 		{
@@ -1726,7 +1726,7 @@
 			"type": "Artifact",
 			"collector_number": "92",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Damned Altar.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Damned Altar.png"
 			}
 		},
 		{
@@ -1736,7 +1736,7 @@
 			"type": "Instant",
 			"collector_number": "74",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Reshape the Battlefield.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Reshape the Battlefield.png"
 			}
 		},
 		{
@@ -1746,7 +1746,7 @@
 			"type": "Enchantment",
 			"collector_number": "139",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Imbued Infection.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Imbued Infection.png"
 			}
 		},
 		{
@@ -1756,7 +1756,7 @@
 			"type": "Instant",
 			"collector_number": "185",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Seed of Hope.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Seed of Hope.png"
 			}
 		},
 		{
@@ -1766,7 +1766,7 @@
 			"type": "Legendary Enchantment Creature — Incarnation ",
 			"collector_number": "96",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Doom.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Doom.png"
 			}
 		},
 		{
@@ -1776,7 +1776,7 @@
 			"type": "Legendary Creature — Demon Cleric ",
 			"collector_number": "116",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Voz'dreth, Pain Spreader.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Voz'dreth, Pain Spreader.png"
 			}
 		},
 		{
@@ -1786,7 +1786,7 @@
 			"type": "Legendary Creature — Demon Cleric ",
 			"collector_number": "114",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Thog'dreth, Ash Spreader.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Thog'dreth, Ash Spreader.png"
 			}
 		},
 		{
@@ -1796,7 +1796,7 @@
 			"type": "Sorcery",
 			"collector_number": "14",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Overclock the Pipeline.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Overclock the Pipeline.png"
 			}
 		},
 		{
@@ -1806,7 +1806,7 @@
 			"type": "Instant",
 			"collector_number": "16",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/We Will Persevere.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/We Will Persevere.png"
 			}
 		},
 		{
@@ -1816,7 +1816,7 @@
 			"type": "Artifact Creature — Construct ",
 			"collector_number": "253",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Wants to Assist.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Wants to Assist.png"
 			}
 		},
 		{
@@ -1826,7 +1826,7 @@
 			"type": "Enchantment — Saga ",
 			"collector_number": "192",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Urban Migration.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Urban Migration.png"
 			}
 		},
 		{
@@ -1836,7 +1836,7 @@
 			"type": "Creature — Crocodile Ape ",
 			"collector_number": "173",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Marsh Chieftain.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Marsh Chieftain.png"
 			}
 		},
 		{
@@ -1846,7 +1846,7 @@
 			"type": "Sorcery",
 			"collector_number": "170",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Ground Growth.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Ground Growth.png"
 			}
 		},
 		{
@@ -1856,7 +1856,7 @@
 			"type": "Instant",
 			"collector_number": "125",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Control the Narrative.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Control the Narrative.png"
 			}
 		},
 		{
@@ -1866,7 +1866,7 @@
 			"type": "Creature — Human Assassin ",
 			"collector_number": "151",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Volatile Infiltrator.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Volatile Infiltrator.png"
 			}
 		},
 		{
@@ -1876,7 +1876,7 @@
 			"type": "World Enchantment",
 			"collector_number": "123",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Blood Eclipse.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Blood Eclipse.png"
 			}
 		},
 		{
@@ -1886,7 +1886,7 @@
 			"type": "Legendary Creature — Elf Shaman ",
 			"collector_number": "84",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Vashat, Sight Touched.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Vashat, Sight Touched.png"
 			}
 		},
 		{
@@ -1896,7 +1896,7 @@
 			"type": "Creature — Human Warrior Wizard ",
 			"collector_number": "60",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Divine Prodigy.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Divine Prodigy.png"
 			}
 		},
 		{
@@ -1906,7 +1906,7 @@
 			"type": "Creature — Human Wizard Coward ",
 			"collector_number": "72",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Overzealous Incompetent.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Overzealous Incompetent.png"
 			}
 		},
 		{
@@ -1916,7 +1916,7 @@
 			"type": "Instant",
 			"collector_number": "171",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Invoke Florus.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Invoke Florus.png"
 			}
 		},
 		{
@@ -1926,7 +1926,7 @@
 			"type": "Instant",
 			"collector_number": "200",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Invoke Serdem.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Invoke Serdem.png"
 			}
 		},
 		{
@@ -1936,7 +1936,7 @@
 			"type": "Instant",
 			"collector_number": "199",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Invoke Phryglium.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Invoke Phryglium.png"
 			}
 		},
 		{
@@ -1946,7 +1946,7 @@
 			"type": "Legendary Land",
 			"collector_number": "259",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Fort Firebolt.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Fort Firebolt.png"
 			}
 		},
 		{
@@ -1956,7 +1956,7 @@
 			"type": "Legendary Land",
 			"collector_number": "262",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Navicca Creek.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Navicca Creek.png"
 			}
 		},
 		{
@@ -1966,7 +1966,7 @@
 			"type": "Legendary Land",
 			"collector_number": "265",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Where They Were Born.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Where They Were Born.png"
 			}
 		},
 		{
@@ -1976,7 +1976,7 @@
 			"type": "Legendary Land",
 			"collector_number": "261",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Mor Cathedral.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Mor Cathedral.png"
 			}
 		},
 		{
@@ -1986,7 +1986,7 @@
 			"type": "Creature — Drake ",
 			"collector_number": "68",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Lightning Winged.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Lightning Winged.png"
 			}
 		},
 		{
@@ -1996,7 +1996,7 @@
 			"type": "Basic Land — Island ",
 			"collector_number": "266",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Basin.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Basin.png"
 			}
 		},
 		{
@@ -2006,7 +2006,7 @@
 			"type": "Basic Land — Forest ",
 			"collector_number": "267",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/City.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/City.png"
 			}
 		},
 		{
@@ -2016,7 +2016,7 @@
 			"type": "Basic Land — Mountain ",
 			"collector_number": "268",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Crater.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Crater.png"
 			}
 		},
 		{
@@ -2026,7 +2026,7 @@
 			"type": "Basic Land — Plains ",
 			"collector_number": "269",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Dune.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Dune.png"
 			}
 		},
 		{
@@ -2036,7 +2036,7 @@
 			"type": "Basic Land",
 			"collector_number": "270",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Fragment.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Fragment.png"
 			}
 		},
 		{
@@ -2046,7 +2046,7 @@
 			"type": "Basic Land — Swamp ",
 			"collector_number": "271",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Sanctuary.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Sanctuary.png"
 			}
 		},
 		{
@@ -2056,7 +2056,7 @@
 			"type": "Creature — Human Soldier ",
 			"collector_number": "90",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Cathedral Gatekeep.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Cathedral Gatekeep.png"
 			}
 		},
 		{
@@ -2066,7 +2066,7 @@
 			"type": "Enchantment — Aura ",
 			"collector_number": "13",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Our Keen Senses.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Our Keen Senses.png"
 			}
 		},
 		{
@@ -2076,7 +2076,7 @@
 			"type": "Enchantment",
 			"collector_number": "164",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Cutthroat Cycle.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Cutthroat Cycle.png"
 			}
 		},
 		{
@@ -2086,7 +2086,7 @@
 			"type": "Creature — Human Citizen ",
 			"collector_number": "146",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Stranded Entourage.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Stranded Entourage.png"
 			}
 		},
 		{
@@ -2096,7 +2096,7 @@
 			"type": "Artifact",
 			"collector_number": "57",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Constellator.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Constellator.png"
 			}
 		},
 		{
@@ -2106,7 +2106,7 @@
 			"type": "Creature — Human Artificer ",
 			"collector_number": "43",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Shift Closer.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Shift Closer.png"
 			}
 		},
 		{
@@ -2116,7 +2116,7 @@
 			"type": "Sorcery",
 			"collector_number": "41",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Send Out the Extraction Team.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Send Out the Extraction Team.png"
 			}
 		},
 		{
@@ -2126,7 +2126,7 @@
 			"type": "Legendary Creature — Human Rogue Scholar ",
 			"collector_number": "37",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Ljuga, Deceitful Discoverer.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Ljuga, Deceitful Discoverer.png"
 			}
 		},
 		{
@@ -2136,7 +2136,7 @@
 			"type": "Creature — Human Citizen ",
 			"collector_number": "42",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Shade Seeker.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Shade Seeker.png"
 			}
 		},
 		{
@@ -2146,7 +2146,7 @@
 			"type": "Artifact Creature — Robot Soldier ",
 			"collector_number": "35",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Guild Guardian.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Guild Guardian.png"
 			}
 		},
 		{
@@ -2156,7 +2156,7 @@
 			"type": "Instant",
 			"collector_number": "32",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Finishing Touch.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Finishing Touch.png"
 			}
 		},
 		{
@@ -2166,7 +2166,7 @@
 			"type": "Creature — Human Scholar ",
 			"collector_number": "50",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Young Learner.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Young Learner.png"
 			}
 		},
 		{
@@ -2176,7 +2176,7 @@
 			"type": "Enchantment — Aura ",
 			"collector_number": "28",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Enthralled by Literature.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Enthralled by Literature.png"
 			}
 		},
 		{
@@ -2186,7 +2186,7 @@
 			"type": "Sorcery",
 			"collector_number": "17",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Accept Faith.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Accept Faith.png"
 			}
 		},
 		{
@@ -2196,7 +2196,7 @@
 			"type": "Sorcery",
 			"collector_number": "26",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Clean Up.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Clean Up.png"
 			}
 		},
 		{
@@ -2206,7 +2206,7 @@
 			"type": "Enchantment — Saga ",
 			"collector_number": "25",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Bound To Repeat Itself.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Bound To Repeat Itself.png"
 			}
 		},
 		{
@@ -2216,7 +2216,7 @@
 			"type": "Artifact Creature — Robot Scholar ",
 			"collector_number": "21",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Archive Assistant.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Archive Assistant.png"
 			}
 		},
 		{
@@ -2226,7 +2226,7 @@
 			"type": "Instant",
 			"collector_number": "18",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Accidental Timetravel.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Accidental Timetravel.png"
 			}
 		},
 		{
@@ -2236,7 +2236,7 @@
 			"type": "Instant",
 			"collector_number": "19",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Adrenaline Panic.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Adrenaline Panic.png"
 			}
 		},
 		{
@@ -2246,7 +2246,7 @@
 			"type": "Enchantment — Aura ",
 			"collector_number": "33",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Globalization.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Globalization.png"
 			}
 		},
 		{
@@ -2256,7 +2256,7 @@
 			"type": "Artifact",
 			"collector_number": "45",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Story Scanner.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Story Scanner.png"
 			}
 		},
 		{
@@ -2266,7 +2266,7 @@
 			"type": "Legendary Land",
 			"collector_number": "263",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Patyukh Archive and Library.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Patyukh Archive and Library.png"
 			}
 		},
 		{
@@ -2276,7 +2276,7 @@
 			"type": "Legendary World Enchantment Creature — Incarnation ",
 			"collector_number": "36",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/History.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/History.png"
 			}
 		},
 		{
@@ -2286,7 +2286,7 @@
 			"type": "Legendary Enchantment — Saga ",
 			"collector_number": "23",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/The Birth of Archeology.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/The Birth of Archeology.png"
 			}
 		},
 		{
@@ -2296,7 +2296,7 @@
 			"type": "Enchantment",
 			"collector_number": "29",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Event Sequencing.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Event Sequencing.png"
 			}
 		},
 		{
@@ -2306,7 +2306,7 @@
 			"type": "Sorcery",
 			"collector_number": "46",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Study, Study, Study!.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Study, Study, Study!.png"
 			}
 		},
 		{
@@ -2316,7 +2316,7 @@
 			"type": "Legendary Artifact",
 			"collector_number": "48",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/The Well of Possibilities.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/The Well of Possibilities.png"
 			}
 		},
 		{
@@ -2326,7 +2326,7 @@
 			"type": "Legendary Creature — Human Scholar ",
 			"collector_number": "31",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Faril, Blind Tutor.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Faril, Blind Tutor.png"
 			}
 		},
 		{
@@ -2336,7 +2336,7 @@
 			"type": "Legendary Planeswalker — Wadii ",
 			"collector_number": "47",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Wadii, Returned Colleague.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Wadii, Returned Colleague.png"
 			}
 		},
 		{
@@ -2346,7 +2346,7 @@
 			"type": "Creature — Human Soldier ",
 			"collector_number": "38",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Patyukh Gatekeep.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Patyukh Gatekeep.png"
 			}
 		},
 		{
@@ -2356,7 +2356,7 @@
 			"type": "Sorcery",
 			"collector_number": "40",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Rush Job.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Rush Job.png"
 			}
 		},
 		{
@@ -2366,7 +2366,7 @@
 			"type": "Creature — Human Scholar ",
 			"collector_number": "27",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Elderly Curious.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Elderly Curious.png"
 			}
 		},
 		{
@@ -2376,7 +2376,7 @@
 			"type": "Sorcery",
 			"collector_number": "30",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Excavation Mishap.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Excavation Mishap.png"
 			}
 		},
 		{
@@ -2386,7 +2386,7 @@
 			"type": "Enchantment Creature — Saga Archive Elemental ",
 			"collector_number": "24",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Book Elemental.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Book Elemental.png"
 			}
 		},
 		{
@@ -2396,7 +2396,7 @@
 			"type": "Legendary Creature — Human Scholar ",
 			"collector_number": "22",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Azza, Assistant Engineer.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Azza, Assistant Engineer.png"
 			}
 		},
 		{
@@ -2406,7 +2406,7 @@
 			"type": "World Enchantment",
 			"collector_number": "49",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Widespread Discovery.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Widespread Discovery.png"
 			}
 		},
 		{
@@ -2416,7 +2416,7 @@
 			"type": "Artifact — Equipment ",
 			"collector_number": "20",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Ancient Khopesh.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Ancient Khopesh.png"
 			}
 		},
 		{
@@ -2426,7 +2426,7 @@
 			"type": "Artifact",
 			"collector_number": "239",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Living Ruin.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Living Ruin.png"
 			}
 		},
 		{
@@ -2436,7 +2436,7 @@
 			"type": "Enchantment Creature — Illusion Spirit ",
 			"collector_number": "104",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Mirage of Demise.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Mirage of Demise.png"
 			}
 		},
 		{
@@ -2446,7 +2446,7 @@
 			"type": "Instant",
 			"collector_number": "15",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Rust Vision.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Rust Vision.png"
 			}
 		},
 		{
@@ -2456,7 +2456,7 @@
 			"type": "Artifact",
 			"collector_number": "172",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Long Forgotten Willow.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Long Forgotten Willow.png"
 			}
 		},
 		{
@@ -2466,7 +2466,7 @@
 			"type": "Creature — Human Advisor ",
 			"collector_number": "144",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Shadowmend Strategist.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Shadowmend Strategist.png"
 			}
 		},
 		{
@@ -2476,7 +2476,7 @@
 			"type": "Artifact Creature — Elemental ",
 			"collector_number": "77",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Shining Imbued.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Shining Imbued.png"
 			}
 		},
 		{
@@ -2486,7 +2486,7 @@
 			"type": "Enchantment",
 			"collector_number": "44",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Story in the Making.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Story in the Making.png"
 			}
 		},
 		{
@@ -2496,7 +2496,7 @@
 			"type": "Artifact Creature — Elemental Ranger ",
 			"collector_number": "212",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Hunter Gatherer.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Hunter Gatherer.png"
 			}
 		},
 		{
@@ -2506,7 +2506,7 @@
 			"type": "Instant",
 			"collector_number": "154",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Birthlight.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Birthlight.png"
 			}
 		},
 		{
@@ -2516,7 +2516,7 @@
 			"type": "Instant",
 			"collector_number": "211",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Fifteen Stones a Month.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Fifteen Stones a Month.png"
 			}
 		},
 		{
@@ -2526,7 +2526,7 @@
 			"type": "Artifact Creature — Robot ",
 			"collector_number": "222",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Automatic Guide.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Automatic Guide.png"
 			}
 		},
 		{
@@ -2536,7 +2536,7 @@
 			"type": "Creature — Skeleton Soldier ",
 			"collector_number": "5",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Frail Horde Member.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Frail Horde Member.png"
 			}
 		},
 		{
@@ -2546,7 +2546,7 @@
 			"type": "Legendary Artifact",
 			"collector_number": "220",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Althum's Ambition.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Althum's Ambition.png"
 			}
 		},
 		{
@@ -2556,7 +2556,7 @@
 			"type": "Legendary Creature — Human Warrior ",
 			"collector_number": "147",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Taphik, Army Leader.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Taphik, Army Leader.png"
 			}
 		},
 		{
@@ -2566,7 +2566,7 @@
 			"type": "Creature — Shark Basilisk ",
 			"collector_number": "188",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Shriekpiercer.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Shriekpiercer.png"
 			}
 		},
 		{
@@ -2576,7 +2576,7 @@
 			"type": "Enchantment",
 			"collector_number": "9",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Macabre to Some.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Macabre to Some.png"
 			}
 		},
 		{
@@ -2586,7 +2586,7 @@
 			"type": "Sorcery",
 			"collector_number": "101",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Like Puppets to Strings.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Like Puppets to Strings.png"
 			}
 		},
 		{
@@ -2596,7 +2596,7 @@
 			"type": "Artifact",
 			"collector_number": "81",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Teleportation Scroll.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Teleportation Scroll.png"
 			}
 		},
 		{
@@ -2606,7 +2606,7 @@
 			"type": "Enchantment",
 			"collector_number": "210",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Drought Fasting.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Drought Fasting.png"
 			}
 		},
 		{
@@ -2616,7 +2616,7 @@
 			"type": "Artifact",
 			"collector_number": "241",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Memories.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Memories.png"
 			}
 		},
 		{
@@ -2626,7 +2626,7 @@
 			"type": "Legendary Enchantment Creature — Deer Spirit ",
 			"collector_number": "174",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Mere, Groundskeeper.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Mere, Groundskeeper.png"
 			}
 		},
 		{
@@ -2636,7 +2636,7 @@
 			"type": "Sorcery",
 			"collector_number": "149",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Taphik's Last Breath.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Taphik's Last Breath.png"
 			}
 		},
 		{
@@ -2646,7 +2646,7 @@
 			"type": "Legendary Creature — Human Artificer ",
 			"collector_number": "65",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Gaura, Brilliant Architect.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Gaura, Brilliant Architect.png"
 			}
 		},
 		{
@@ -2656,7 +2656,7 @@
 			"type": "Enchantment — Aura ",
 			"collector_number": "39",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Perfect Place to Rest.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Perfect Place to Rest.png"
 			}
 		},
 		{
@@ -2666,7 +2666,7 @@
 			"type": "World Artifact",
 			"collector_number": "224",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Brillisphere.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Brillisphere.png"
 			}
 		},
 		{
@@ -2676,7 +2676,7 @@
 			"type": "Artifact Creature — Construct ",
 			"collector_number": "252",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Towering Tower.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Towering Tower.png"
 			}
 		},
 		{
@@ -2686,7 +2686,7 @@
 			"type": "World Enchantment",
 			"collector_number": "87",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/A Better World Waits.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/A Better World Waits.png"
 			}
 		},
 		{
@@ -2696,7 +2696,7 @@
 			"type": "Legendary Creature — Human Cleric ",
 			"collector_number": "208",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Zarev, Savior of the Althum.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Zarev, Savior of the Althum.png"
 			}
 		},
 		{
@@ -2706,7 +2706,7 @@
 			"type": "Legendary Creature — Human Knight ",
 			"collector_number": "130",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTG/refs/heads/main/Exports/Sheol/Farlas, the First Blade.png"
+				"en": "https://raw.githubusercontent.com/ChristosWhatling/AngelFormatMTGImages/refs/heads/main/Shatterain/Shatterain-files/Farlas, the First Blade.png"
 			}
 		},
 		]
